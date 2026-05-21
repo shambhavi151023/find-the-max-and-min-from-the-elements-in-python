@@ -1,0 +1,5 @@
+elements = input("Enter the elements with spaces: ").split()
+largest = max(elements)
+smallest = min(elements)
+print("The largest element is:", largest)
+print("The smallest element is:", smallest)
